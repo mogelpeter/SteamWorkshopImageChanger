@@ -1,0 +1,15 @@
+# Downloaded dependencies
+steamworks/
+steamcmd/
+
+# Temporary files created during execution
+steam_api.dll
+steam_api64.dll
+steam_appid.txt
+*.cs
+*.exe
+
+# Logs
+*.log
+*.txt
+!README.md
