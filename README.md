@@ -57,6 +57,10 @@ The script will guide you through:
 | `-ImagePath` | Path to the new preview image |
 | `-PublishedFileId` | Workshop item ID (from URL) |
 | `-AppId` | Game's Steam App ID (optional, auto-detected) |
+| `-ChangeNote` | Change note for the item's change log (default: `Updated preview image`, empty = none) |
+| `-SteamApiDll` | Custom path to `steam_api64.dll` (optional, otherwise taken from an installed game) |
+
+`-PublishedFileId` also accepts the full workshop URL.
 
 ## Image Requirements
 
