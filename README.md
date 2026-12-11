@@ -1,5 +1,12 @@
 # Steam Workshop Image Changer
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-718096?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows-4a5568?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/status-stable-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-PowerShell-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+
 A PowerShell script to change the preview/thumbnail image of your Steam Workshop items.
 
 **No separate login required!** Connects directly to your running Steam client.
